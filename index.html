@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <img src="images/1.png" alt="" id="one">
+            <img src="images/2.png" alt="" id="two">
+            <img src="images/3.png" alt="" id="three">
+            <img src="Images/4.png" alt="" id="four">
+        </div>
+    </header>
+    <main>
+        <section>
+            <div class="main-container">
+                <h1 class="main-text">Parallax Effect</h1>
+                <div class="text">
+                    <p>The parallax effect is a popular technique used in web design to create an illusion of depth and motion on a normally flat webpage. It works by making different layers of a website, such as background images, foreground text, and other visual elements, move at different speeds when the user scrolls. Usually, the background moves more slowly while the content in the front moves faster, which makes the page feel more dynamic and three-dimensional. This effect is inspired by how humans perceive depth in the real world for example, when you walk forward, nearby objects like trees appear to move faster than distant objects like mountains. Because of this natural behavior, the parallax effect makes websites feel more immersive, visually engaging, and modern. It is commonly used in landing pages, portfolios, and storytelling websites to guide user attention and enhance visual experience. However, if it is overused or poorly implemented, it can affect performance and make the site harder to use, especially on mobile devices</p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script>
+        const one = document.getElementById("one");
+        const two = document.getElementById("two");
+        const three = document.getElementById("three");
+        const four = document.getElementById("four");
+        
+        document.addEventListener("scroll", () => {
+            let value = window.scrollY;
+
+            two.style.left = -30+ value *2 + "px";
+            three.style.bottom = -30 + value * 2 +"px";
+        })
+
+    </script>
+
+</body>
+</html>
